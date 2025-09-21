@@ -1,0 +1,81 @@
+/* TruthGuard Styles */
+.truthguard-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: bold;
+  padding: 4px 8px;
+  border-radius: 4px;
+  margin: 4px 0;
+  z-index: 1000;
+  cursor: help;
+}
+
+.truthguard-tooltip {
+  position: absolute;
+  background-color: #333;
+  color: white;
+  padding: 10px;
+  border-radius: 4px;
+  font-size: 12px;
+  width: 250px;
+  z-index: 1001;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.3s;
+  font-family: Arial, sans-serif;
+}
+
+/* Instagram-specific styles */
+.truthguard-check-button {
+  position: relative;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  cursor: pointer;
+  height: 24px !important;
+  width: 24px !important;
+  color: #262626 !important;
+  margin: 0 8px !important;
+  background-color: transparent !important;
+  transition: transform 0.2s ease !important;
+}
+
+.truthguard-check-button svg {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.75;
+  transition: all 0.2s ease;
+}
+
+.truthguard-check-button:hover svg {
+  color: #0095f6;
+}
+
+.truthguard-modal {
+  color: #000 !important;
+}
+
+.truthguard-modal h3,
+.truthguard-modal p,
+.truthguard-modal div {
+  color: #000 !important;
+}
+
+/* Modal animation */
+@keyframes truthguard-spin {
+  to { transform: rotate(360deg); }
+}
+
+/* Demo page specific styles */
+.demo-instagram .truthguard-check-button {
+  display: inline-flex !important;
+  margin-left: 10px;
+}
+
+/* For demo purposes - adding class to Instagram posts */
+.x78zum5.xdt5ytf.x5yr21d {
+  position: relative;
+}
